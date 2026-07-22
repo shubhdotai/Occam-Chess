@@ -4,6 +4,13 @@ A compact native chess engine: Rust does the bitboard move generation, evaluatio
 search, transposition table, time control, and UCI protocol. Python is only the thin
 GUI, PGN, and match-runner layer.
 
+## Why Occam?
+
+Occam's Razor means preferring the simplest solution that fully solves the problem.
+This engine applies it by keeping Python as a thin interface, moving only the
+performance-critical chess core to Rust, and choosing a small set of proven search
+techniques that deliver the most playing strength for the least complexity.
+
 The engine uses iterative deepening, aspiration windows, fail-soft PVS, quiescence
 search, a lock-free transposition table, null-move pruning, razoring, futility pruning,
 late-move reductions, killer/history ordering, SEE, tapered evaluation, a small opening
